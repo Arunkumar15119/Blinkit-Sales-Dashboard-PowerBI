@@ -107,13 +107,3 @@ Blinkit-Sales-Dashboard-PowerBI/
     ├── Sales_Analysis.png
     ├── Performance_Dashboard.png
     └── Decomposition_Tree.png
-```
-
-### Folder Description
-
-| File/Folder | Description |
-|-------------|-------------|
-| `Dashboard.pbix` | Power BI dashboard file |
-| `Dataset.xlsx` | Source dataset used for analysis |
-| `README.md` | Documentation for the project |
-| `Screenshots/` | Images of the dashboard pages |
